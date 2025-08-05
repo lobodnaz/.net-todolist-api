@@ -1,0 +1,11 @@
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\bin\Debug\net9.0\ToDoList.Shared.deps.json
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\bin\Debug\net9.0\ToDoList.Shared.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\bin\Debug\net9.0\ToDoList.Shared.pdb
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.AssemblyInfoInputs.cache
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.AssemblyInfo.cs
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.csproj.CoreCompileInputs.cache
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\refint\ToDoList.Shared.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ToDoList.Shared.pdb
+C:\development\ToDoList\ToDoListAPI\ToDoList.Shared\obj\Debug\net9.0\ref\ToDoList.Shared.dll

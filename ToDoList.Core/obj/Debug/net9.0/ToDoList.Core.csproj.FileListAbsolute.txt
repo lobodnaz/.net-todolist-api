@@ -1,0 +1,15 @@
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\bin\Debug\net9.0\ToDoList.Core.deps.json
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\bin\Debug\net9.0\ToDoList.Core.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\bin\Debug\net9.0\ToDoList.Core.pdb
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.AssemblyInfoInputs.cache
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.AssemblyInfo.cs
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.csproj.CoreCompileInputs.cache
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\refint\ToDoList.Core.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.pdb
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ref\ToDoList.Core.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\bin\Debug\net9.0\ToDoList.Shared.dll
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\bin\Debug\net9.0\ToDoList.Shared.pdb
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.Core.csproj.AssemblyReference.cache
+C:\development\ToDoList\ToDoListAPI\ToDoList.Core\obj\Debug\net9.0\ToDoList.22EDCBEA.Up2Date
